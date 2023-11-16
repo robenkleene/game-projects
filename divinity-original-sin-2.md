@@ -6,3 +6,4 @@
 - [ ] Sell old gear
 - [ ] Return to well at level 9
 - [ ] Research Summoning level 10
+
