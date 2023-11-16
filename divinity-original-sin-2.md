@@ -1,0 +1,7 @@
+# Divinity Original Sin 2
+
+- [ ] Find skill book for boosting stats, return to tower
+- [ ] Find other tyrant items
+- [ ] Get identifying glass and identify items
+- [ ] Sell old gear
+- [ ] Return to well at level 9
