@@ -5,13 +5,13 @@
 - [x] Should you sell old gear?
     - Sell and keep uniques
 - [x] can I get rid of old books?
-    - [ ] Keep notes, sell books
-- [ ] Find second backpack
+    - [x] Keep notes, sell books
+- [x] Find second backpack
     - [Different types of containers that weigh 1 or less. You can use them for inventory management. One for crafting items, one for scrolls and potions, etc.: DivinityOriginalSin](https://www.reddit.com/r/DivinityOriginalSin/comments/pmx9hy/different_types_of_containers_that_weigh_1_or/)
     - Inn is elf near turtles has a bag [Different types of containers that weigh 1 or less. You can use them for inventory management. One for crafting items, one for scrolls and potions, etc.: DivinityOriginalSin](https://www.reddit.com/r/DivinityOriginalSin/comments/pmx9hy/comment/iga414m/)
-- [ ] Read all crafting recipes
-- [ ] Sell old gear
-- [ ] Get identifying glass and identify items
+- [x] Read all crafting recipes
+- [x] Sell old gear
+- [x] Get identifying glass and identify items
 - [ ] Get Peace of Mind, research where
     - [Peace of Mind | Divinity Original Sin 2 Wiki](https://divinityoriginalsin2.wiki.fextralife.com/Peace+of+Mind)
         - Stingtail [Divinity Original Sin 2: Stingtail - Orcz.com, The Video Games Wiki](http://orcz.com/Divinity_Original_Sin_2:_Stingtail)
