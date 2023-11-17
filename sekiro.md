@@ -1,0 +1,3 @@
+# Sekiro
+
+- [ ] Train Mekiro counter
