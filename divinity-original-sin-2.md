@@ -4,7 +4,10 @@
 - [x] Research Summoning level 10
 - [x] Should you sell old gear?
     - Sell and keep uniques
-- [ ] can I get rid of old books?
+- [x] can I get rid of old books?
+    - [ ] Keep notes, sell books
+- [ ] Find second backpack
+    - [Different types of containers that weigh 1 or less. You can use them for inventory management. One for crafting items, one for scrolls and potions, etc.: DivinityOriginalSin](https://www.reddit.com/r/DivinityOriginalSin/comments/pmx9hy/different_types_of_containers_that_weigh_1_or/)
 - [ ] Read all crafting recipes
 - [ ] Sell old gear
 - [ ] Get identifying glass and identify items
