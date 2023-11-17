@@ -12,16 +12,17 @@
 - [x] Read all crafting recipes
 - [x] Sell old gear
 - [x] Get identifying glass and identify items
-- [ ] Get Peace of Mind, research where
-    - [Peace of Mind | Divinity Original Sin 2 Wiki](https://divinityoriginalsin2.wiki.fextralife.com/Peace+of+Mind)
-        - Stingtail [Divinity Original Sin 2: Stingtail - Orcz.com, The Video Games Wiki](http://orcz.com/Divinity_Original_Sin_2:_Stingtail)
+
 - [ ] Find other tyrant items
 
 ## Later
 
 - [ ] Return to well at level 9, use this trick for more loot
     - [Do well trick](https://divinityoriginalsin2.wiki.fextralife.com/Braccus+Rex's+Tower) 
-
+- [ ] Get Peace of Mind, research where *pickpocket off of Samadel after point in pyro*
+    - [Peace of Mind | Divinity Original Sin 2 Wiki](https://divinityoriginalsin2.wiki.fextralife.com/Peace+of+Mind)
+        - [x] Stingtail [Divinity Original Sin 2: Stingtail - Orcz.com, The Video Games Wiki](http://orcz.com/Divinity_Original_Sin_2:_Stingtail)
+        - Samadel [Sanctuary of Amadia | Divinity Original Sin 2 Wiki](https://divinityoriginalsin2.wiki.fextralife.com/Sanctuary+of+Amadia)
 ## Containers
 
 backpack- you can get it by recruiting a mercenary and dismissing them.
