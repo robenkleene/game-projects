@@ -4,6 +4,7 @@
 - [x] Research Summoning level 10
 - [x] Should you sell old gear?
     - Sell and keep uniques
+- [ ] can I get rid of old books?
 - [ ] Read all crafting recipes
 - [ ] Sell old gear
 - [ ] Get identifying glass and identify items
