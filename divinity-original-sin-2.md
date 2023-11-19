@@ -12,8 +12,9 @@
 - [x] Read all crafting recipes
 - [x] Sell old gear
 - [x] Get identifying glass and identify items
-
-- [ ] Find other tyrant items
+- [x] Find other tyrant items
+- [ ] Finish flaming pigs
+- [ ] Wear artifacts of the tyrant
 
 ## Later
 
@@ -23,6 +24,7 @@
     - [Peace of Mind | Divinity Original Sin 2 Wiki](https://divinityoriginalsin2.wiki.fextralife.com/Peace+of+Mind)
         - [x] Stingtail [Divinity Original Sin 2: Stingtail - Orcz.com, The Video Games Wiki](http://orcz.com/Divinity_Original_Sin_2:_Stingtail)
         - Samadel [Sanctuary of Amadia | Divinity Original Sin 2 Wiki](https://divinityoriginalsin2.wiki.fextralife.com/Sanctuary+of+Amadia)
+
 ## Containers
 
 backpack- you can get it by recruiting a mercenary and dismissing them.
