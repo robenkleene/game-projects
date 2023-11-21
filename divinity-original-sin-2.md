@@ -13,8 +13,10 @@
 - [x] Sell old gear
 - [x] Get identifying glass and identify items
 - [x] Find other tyrant items
-- [ ] Finish flaming pigs
-- [ ] Wear artifacts of the tyrant
+- [x] Finish flaming pigs
+- [x] Wear artifacts of the tyrant
+- [x] Check quest log for ideas
+- [ ] Get wind teleportation skill
 
 ## Later
 
