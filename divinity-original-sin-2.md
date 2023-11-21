@@ -16,7 +16,8 @@
 - [x] Finish flaming pigs
 - [x] Wear artifacts of the tyrant
 - [x] Check quest log for ideas
-- [ ] Get wind teleportation skill
+- [x] Get wind teleportation skill
+- [ ] Get Skin Graft (level 9)
 
 ## Later
 
