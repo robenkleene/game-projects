@@ -17,7 +17,17 @@
 - [x] Wear artifacts of the tyrant
 - [x] Check quest log for ideas
 - [x] Get wind teleportation skill
+- [ ] Try using trade button?
+
+## Builds
+
 - [ ] Get Skin Graft (level 9)
+- [ ] Savage Sortilege and Elemental Affinity on Necro and Pyro/Geo
+- [ ] Explosive trap, impalement, fireball for geo/pyro
+- [ ] Searing Daggers for Pyro
+- [ ] Glass Cannon and Pawn for Rogue
+- [ ] Teleport, corpse explosion, raise bloated corpse (overcharged with summoning) for necro
+- [ ] Far Out Man and Mnemonic on summoner
 
 ## Later
 
