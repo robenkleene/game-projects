@@ -38,14 +38,3 @@
         - [x] Stingtail [Divinity Original Sin 2: Stingtail - Orcz.com, The Video Games Wiki](http://orcz.com/Divinity_Original_Sin_2:_Stingtail)
         - Samadel [Sanctuary of Amadia | Divinity Original Sin 2 Wiki](https://divinityoriginalsin2.wiki.fextralife.com/Sanctuary+of+Amadia)
 
-## Containers
-
-backpack- you can get it by recruiting a mercenary and dismissing them.
-basket 1- common. there's 3 on them on the prologue ship.
-basket 2- first one you can get is near Unnis (elf near the turtles on fort joy)
-basket 3- I don't think you can get this on Act 1. there's one near the black bull tavern.
-basket 4- There are baskets that look similar to this but can't put items in it. the one you can put items in it ''looks like it has carrots in it outside of your inventory'' like shown in the second picture.
-fish bucket- common. found near fishes.
-pouch- you can dig one near the entrance of hidden alcove in fort joy.
-purple pouch- the only way you can get it is from Unnis (through dialogue, pickpocketing or killing her).
-Fish bucket weigh 0.5. Everything else weigh 1. There's also the normal backpack which weigh 0. You can craft it by combining leather scraps and rope. But don't add more than one because they will switch places when you 'auto sort' and you will not be able to tell which one is which.
