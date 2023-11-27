@@ -17,7 +17,8 @@
 - [x] Wear artifacts of the tyrant
 - [x] Check quest log for ideas
 - [x] Get wind teleportation skill
-- [ ] Try using trade button?
+- [x] Try using trade button?
+- [ ] Rallying cry, power infusion for summoner
 
 ## Builds
 
