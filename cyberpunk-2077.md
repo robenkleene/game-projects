@@ -1,7 +1,9 @@
 # Cyberpunk 2077
 
-- [ ] Get monowire finisher
+- [x] Get monowire finisher
+- [x] Don't need hat anymore
+- [ ] Use Amnesty
 - [ ] Update bait so it doesn't alert
 - [ ] Update monowire to improve damage
-- [ ] Get best pistol from stash for silencer
-- [ ] Improve camp for duration
+- [x] Get best pistol from stash for silencer
+- [ ] Improve camo for duration
