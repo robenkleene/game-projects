@@ -5,3 +5,34 @@
 - [New player hoping to build a battle mage: darksouls](https://www.reddit.com/r/darksouls/comments/on52y7/new_player_hoping_to_build_a_battle_mage/)
 - [Pyro Knight Build: darksouls](https://www.reddit.com/r/darksouls/comments/16rsbh6/pyro_knight_build/)
 - [black knight build | Dark Souls Wiki](https://darksouls.wiki.fextralife.com/black+knight+build)
+
+## Old Build
+
+### Stats
+
+- Vigor: 33
+- Attunement: 18
+- Endurance: 30
+- Vitality: 20
+- Strength: 18
+- Dexterity: 18
+- Intelligence: 40
+- Faith: 40
+- Luck: 7
+
+### Gear
+
+- Pyromancy Flame +10
+- Black knight shield
+- Dark Lothric Sword
+- Darkmoon Long Bow
+- Covetous Serpent Ring
+- Sage Ring
+- Prisoner's Chain
+- Ring of Favor
+
+### Spells
+
+- Chaos Bed Vestiges
+- Black Fire Orb
+
