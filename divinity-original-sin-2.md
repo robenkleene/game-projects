@@ -18,7 +18,39 @@
 - [x] Check quest log for ideas
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
-- [ ] Rallying cry, power infusion for summoner
+
+
+## Skills
+
+### Summoner
+
+- [ ] Rallying cry
+- [ ] power infusion
+
+### Wizard
+
+- [ ] *Mass Explosive Trap (combine hunt as and Otto, one must be source book)
+- [ ] Nether Swap (move away ally and get targets close to each other)
+- [ ] Skin Graft
+- [ ] Teleportation
+- [ ] Dust Blast
+
+### Rogue
+
+- [ ] Uncanny Evasion
+- [ ] Cloak & dagger
+- [ ] Haste (only without glass cannon)
+- [ ] Cloak
+
+### Necromancer
+
+- [ ] Tactical Retreat
+- [ ] Mass Corpse Explosion (combine pyro and necro, one must be source)
+- [ ] Nether Swap
+- [ ] Teleport
+- [ ] Grasp of the Starved
+- [ ] Adrenaline
+- [ ] Skin Graft
 
 ## Builds
 
