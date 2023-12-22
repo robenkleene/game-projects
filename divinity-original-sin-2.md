@@ -19,7 +19,7 @@
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
 - [ ] Kill all the magisters for XP, don't infiltrate
-
+- [ ] Respec Lohse to Elemental Conjurer
 
 ## Skills
 
@@ -27,6 +27,10 @@
 
 - [ ] Rallying cry
 - [ ] power infusion
+- [ ] Dominate Mind
+- [ ] Adrenaline
+- [ ] Teleportation
+- [ ] Nether Swap
 
 ### Wizard
 
