@@ -18,6 +18,7 @@
 - [x] Check quest log for ideas
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
+- [ ] Kill all the magisters for XP, don't infiltrate
 
 
 ## Skills
