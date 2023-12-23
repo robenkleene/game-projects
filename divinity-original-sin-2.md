@@ -18,6 +18,11 @@
 - [x] Check quest log for ideas
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
+- [ ] Lohse should probably be barter since humans get plus barter?
+	- [ ] Sebille: Lucky Charm
+	- [ ] Lohse: Loremaster
+	- [ ] Red Prince: Persuasion
+	- [ ] Fane: Thievery
 - [ ] Give a character lucky charm?
 - [ ] Buy cheap leveled up gear
 - [ ] Use smoke cloud for stealing?
