@@ -19,7 +19,9 @@
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
 - [ ] Kill all the magisters for XP, don't infiltrate
-- [ ] Respec Lohse to Elemental Conjurer
+- [ ] Re-spec Lohse to Elemental Conjurer
+- [ ] Add Master of Sparks to Rogue
+- [ ] Torturer work tremor combo, ignite/torturer
 
 ## Skills
 
@@ -42,6 +44,7 @@
 
 ### Rogue
 
+- [ ] Sparking Swings
 - [ ] Uncanny Evasion
 - [ ] Cloak & dagger
 - [ ] Haste (only without glass cannon)
