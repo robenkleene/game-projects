@@ -19,9 +19,10 @@
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
 - [ ] Kill all the magisters for XP, don't infiltrate
-- [ ] Re-spec Lohse to Elemental Conjurer
+- [x] Re-spec Lohse to Elemental Conjurer
+- [ ] Tactical retreat necro
 - [ ] Add Master of Sparks to Rogue
-- [ ] Torturer work tremor combo, ignite/torturer
+- [x] Torturer work tremors combo, ignite/torturer
 
 ## Skills
 
