@@ -18,6 +18,7 @@
 - [x] Check quest log for ideas
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
+- [ ] Use smoke cloud for stealing?
 - [ ] Kill all the magisters for XP, don't infiltrate
 - [x] Re-spec Lohse to Elemental Conjurer
 - [ ] Tactical retreat necro
