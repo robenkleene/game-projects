@@ -27,6 +27,7 @@
 - [ ] Buy cheap leveled up gear
 - [ ] Use smoke cloud for stealing?
 - [ ] Kill all the magisters for XP, don't infiltrate
+- [ ] Try thievery with teleport (teleport the ally away, need thievery 4)
 - [x] Re-spec Lohse to Elemental Conjurer
 - [ ] Tactical retreat necro
 - [ ] Add Master of Sparks to Rogue
