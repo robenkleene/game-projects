@@ -18,20 +18,25 @@
 - [x] Check quest log for ideas
 - [x] Get wind teleportation skill
 - [x] Try using trade button?
-- [ ] Lohse should probably be barter since humans get plus barter?
-	- [ ] Sebille: Lucky Charm
-	- [ ] Lohse: Loremaster
-	- [ ] Red Prince: Persuasion
-	- [ ] Fane: Thievery
-- [ ] Give a character lucky charm?
-- [ ] Buy cheap leveled up gear
-- [ ] Use smoke cloud for stealing?
+- [x] Lohse should probably be barter since humans get plus barter?
+	- [x] Sebille: Lucky Charm
+	- [x] Lohse: Loremaster
+	- [x] Red Prince: Persuasion
+	- [x] Fane: Thievery
+- [x] Give a character lucky charm?
+- [x] Buy cheap leveled up gear
+- [x] Use smoke cloud for stealing?
 - [ ] Kill all the magisters for XP, don't infiltrate
-- [ ] Try thievery with teleport (teleport the ally away, need thievery 4)
+- [x] Try thievery with teleport (teleport the ally away, need thievery 4)
 - [x] Re-spec Lohse to Elemental Conjurer
-- [ ] Tactical retreat necro
-- [ ] Add Master of Sparks to Rogue
+- [x] Tactical retreat necro
+- [x] Add Master of Sparks to Rogue
 - [x] Torturer work tremors combo, ignite/torturer
+- [ ] Get cat treasure
+- [ ] Do element puzzle at bottom of house
+- [ ] Ignition is AOE
+- [ ] Get rid of farsighted infusion, get supercharger
+- [ ] Use searing dagger for incarnate
 
 ## Skills
 
