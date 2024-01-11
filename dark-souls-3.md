@@ -1,6 +1,10 @@
 
 # Dark Souls 3
 
+- [ ] Kill Dark Wraith
+
+## Old
+
 - [x] Use elevator shortcut requiring key
 - [x] Get Estus shard
 - [x] Make sure I already got that shield
