@@ -1,7 +1,9 @@
 
 # Dark Souls 3
 
-- [ ] Kill Dark Wraith
+- [x] Kill Dark Wraith
+- [ ] Do the free levels before abyss watchers
+- [ ] Kill Crystal Lizard
 
 ## Old
 
