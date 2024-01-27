@@ -2,8 +2,13 @@
 # Dark Souls 3
 
 - [x] Kill Dark Wraith
-- [ ] Do the free levels before abyss watchers
+- [x] Do the free levels before abyss watchers
 - [ ] Kill Crystal Lizard
+- [ ] Kill the crab for Lingering Dragoncrest Ring (giant helps where there are white trees)
+- [ ] Get Slumbering Dragoncrest Ring
+	- [ ] Get Golden Scroll
+	- [ ] Buy Aural Decoy, Farron Flashsword, Pestilent Mist and Spook
+	- [ ] Buy Hidden Body
 
 ## Old
 
