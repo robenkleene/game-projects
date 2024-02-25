@@ -146,6 +146,7 @@
 - [DEXter: SL125 Pure Dex Build : DkS3Builds](https://www.reddit.com/r/DkS3Builds/comments/6fgluf/dexter_sl125_pure_dex_build/)
 - [Dark Souls 3 Dex build : darksouls3](https://www.reddit.com/r/darksouls3/comments/b3t1py/dark_souls_3_dex_build/)
 - [Optimal DEX for pure dex builds? : DkS3Builds](https://www.reddit.com/r/DkS3Builds/comments/fvn848/optimal_dex_for_pure_dex_builds/)
+- 40 DEX, 60 INT, that normally runs with 18 ATT, 27 to 34 VIG, 20-25 END
 
 ## Events
 
