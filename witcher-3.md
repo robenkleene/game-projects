@@ -9,8 +9,9 @@
 - [x] Find White Raffard’s Decoction
 - [x] Outside Oxenfurt Herbalist Hut [White Raffard’s Decoction recept? :: The Witcher 3: Wild Hunt General Discussions](https://steamcommunity.com/app/292030/discussions/0/613958868372052861/)
 - [x] More Herbalist info ["White Raffard's decoction" Best potion in game by far : witcher](https://www.reddit.com/r/witcher/comments/3awai4/white_raffards_decoction_best_potion_in_game_by/)
-- [ ] Do Faithful Friends
+- [x] Do Faithful Friends
 - [ ] Try crossbow auto-aim, just tap the fire button
+- [ ] Invigoration runewright synergies with Katakan and Ekhidna decoctions, Swallow, White Raffords and Superior Golden Oriole potions
 
 ## Notes
 
